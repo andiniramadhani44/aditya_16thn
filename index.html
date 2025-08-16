@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ultah Aditya ke-16 🎉</title>
+  <style>
+    body {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      background: linear-gradient(135deg, #fceabb, #3684e3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      flex-direction: column;
+      color: #721817;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.4em;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 1.5em;
+      max-width: 500px;
+    }
+
+    #loveButton {
+      background-color: #e91e63;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1.2em;
+      color: white;
+      border-radius: 40px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(233, 30, 99, 0.5);
+    }
+
+    #loveButton:hover {
+      background-color: #ad1457;
+    }
+
+    .heart {
+      position: fixed;
+      font-size: 24px;
+      color: #e91e63;
+      animation: floatUp 2s forwards ease-out;
+      user-select: none;
+      pointer-events: none;
+      opacity: 0.9;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.9;
+      }
+      100% {
+        transform: translateY(-150px) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Selamat Ulang Tahun ke-16, Aditya Wardana! 🥳</h1>
+
+  <p>HAIII PACARR AKUUUUU💖,ciee km buka web yg aku buat yaa, ini aku bikin untuk pacar aku yg paling aku sayang. Anjayyyy</p>
+  <p>ehem ehem ada yg nambah tua nih hahaha, selamat ulang tahun yaa sayangg, semoga sehat selalu, panjang umur, murah rezeki, nurut sm mmh, jdi pribadi yg baik lagi, lebih sabar ngadepin aku wkwk, makin sayang sm aku, intinya banyak yg mau aku ucapin, lebih lengkapnya nnti yaa pas ketemuu hehe, OH IYAA 1 LAGI, jgn pernah berubah ya, tetap jdi adit yg aku kenal, okeeeii? babaii, I LOVE U SAYANGGKU CINTAKU ❤</p>
+
+  <button id="loveButton">Kirim Cinta ❤</button>
+  <script>
+    const loveButton = document.getElementById('loveButton');
+
+    loveButton.addEventListener('click', () => {
+      for (let i = 0; i < 16; i++) {
+        setTimeout(createHeart, i * 100);
+      }
+    })
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.bottom = '20px';
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
